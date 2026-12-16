@@ -88,7 +88,7 @@ Use these archives only with the matching v4.14 edition.
 ### Proxifier v4.15 Chinese Beta
 
 1. Download and install the original `ProxifierSetup.exe` from the [4.15-Beta folder](4.15-Beta/).
-2. Download [Proxifier-v4.15-Chs-Beta.zip](4.15-Beta/Proxifier-v4.15-Chs-Beta.zip) and replace the installed program files with those in its `CN` folder.
+2. For the standard edition, either download [Proxifier-v4.15-Chs-Beta.zip](4.15-Beta/Proxifier-v4.15-Chs-Beta.zip) or get the files from the [`CN` folder](4.15-Beta/CN/), then replace the installed program files. The ZIP is a convenient package of the same three files in `CN`; you only need one of these options.
 3. For the portable edition, use [ProxifierPE-v4.15-Chs-Beta.zip](4.15-Beta/ProxifierPE-v4.15-Chs-Beta.zip).
 
 This is a test build. The localized executables have modified resources and no longer retain the original digital signature. The original installer and portable package are kept alongside the localized files.

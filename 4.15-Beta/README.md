@@ -10,7 +10,7 @@
 
 - `ProxifierSetup.exe`：官方 4.15 安装程序。
 - `Proxifier-v4.15-Chs-Beta.zip`：标准版汉化文件。安装官方程序后，先关闭程序，再将压缩包中 `CN/` 的文件复制到安装目录。
-- `ProxifierPE.zip`：官方 4.15 便携版原包。
+- `Proxifier PE v4.15 Original.zip`：官方 4.15 便携版原包。
 - `ProxifierPE-v4.15-Chs-Beta.zip`：便携版汉化测试包，可解压后直接运行。
 
 汉化仅替换程序资源，未修改程序代码或授权逻辑。修改资源后，汉化可执行文件不再保留官方数字签名。本包尚未经过 Windows 实机测试，请反馈界面显示、连接行为及任何未汉化内容。

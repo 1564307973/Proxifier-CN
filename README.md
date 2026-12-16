@@ -60,7 +60,7 @@ Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.
 - 🔒 Security updates.
 - 🎨 Minor UI improvements.
 
-📢 *The 4.12 archive is for version 4.12 only. The 4.15 package is a beta build for testing; always use a localization package that matches the installed version.*
+📢 *Packages are grouped by Proxifier version. The 4.15 package is a beta build for testing; always use a localization package that matches the installed version.*
 
 ---
 
@@ -68,11 +68,22 @@ Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.
 
 ### Proxifier v4.12 Chinese Package
 
-1. Download the `Proxifier v4.12 Chs.7z` archive.
+1. Download [Proxifier v4.12 Chs.7z](4.12/Proxifier%20v4.12%20Chs.7z).
 2. Extract it to find:
    - `ProxifierSetup.exe`: Official v4.12 installer.
    - `CN` folder: Localized program files.
 3. Install the official Proxifier, then replace the files in the installation directory with those in the `CN` folder to complete the localization.
+
+### Proxifier v4.12 Portable Edition
+
+Download and extract [Proxifier PE v4.12 Chs.7z](4.12/Proxifier%20PE%20v4.12%20Chs.7z), then run the portable program. This archive contains Proxifier PE v4.12.
+
+### Proxifier v4.14 Chinese Packages
+
+- Standard Edition: [Proxifier v4.14 Chs.rar](4.14/Proxifier%20v4.14%20Chs.rar)
+- Portable Edition: [Proxifier PE v4.14 Chs.rar](4.14/Proxifier%20PE%20v4.14%20Chs.rar)
+
+Use these archives only with the matching v4.14 edition.
 
 ### Proxifier v4.15 Chinese Beta
 
@@ -82,21 +93,16 @@ Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.
 
 This is a test build. The localized executables have modified resources and no longer retain the original digital signature. The original installer and portable package are kept alongside the localized files.
 
-### Proxifier PE Portable Edition
-
-1. Download the `Proxifier PE.7z` archive.
-2. Extract and run directly. No installation is needed, and the localized files are already applied.
-
 ---
 
 ## 🖼️ Screenshots
 
 ### Proxifier Chinese Version
-![Proxifier Chinese Version](Proxifier%202025-03-29%20191255.png)
+![Proxifier Chinese Version](assets/Proxifier%202025-03-29%20191255.png)
 *Example of Proxifier Chinese Version interface*
 
 ### Proxifier PE Chinese Version
-![Proxifier PE Chinese Version](Proxifier%20PE%202025-03-29%20191144.png)
+![Proxifier PE Chinese Version](assets/Proxifier%20PE%202025-03-29%20191144.png)
 *Example of Proxifier PE Chinese Version interface*
 
 ---

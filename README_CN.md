@@ -88,7 +88,7 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
 ### Proxifier v4.15 汉化测试版
 
 1. 从 [4.15-Beta 文件夹](4.15-Beta/) 下载并安装原版 `ProxifierSetup.exe`。
-2. 下载 [Proxifier-v4.15-Chs-Beta.zip](4.15-Beta/Proxifier-v4.15-Chs-Beta.zip)，将压缩包内 `CN` 文件夹中的文件替换到程序安装目录。
+2. 标准版汉化文件有两种获取方式：下载 [Proxifier-v4.15-Chs-Beta.zip](4.15-Beta/Proxifier-v4.15-Chs-Beta.zip)，或直接从 [`CN` 文件夹](4.15-Beta/CN/)获取文件，然后替换程序安装目录中的对应文件。ZIP 只是将 `CN` 目录里的相同三个文件打包，二选一即可，无需重复下载。
 3. 便携版测试包：[ProxifierPE-v4.15-Chs-Beta.zip](4.15-Beta/ProxifierPE-v4.15-Chs-Beta.zip)。
 
 此版本仅供测试。汉化后的可执行文件修改了资源，因此不再保留原版数字签名；原始安装包和便携包仍保留在同一目录。

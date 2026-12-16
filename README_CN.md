@@ -60,7 +60,7 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
 - 🔒 安全更新
 - 🎨 少量界面改进
 
-📢 *4.12 压缩包仅适用于 4.12。4.15 汉化包为测试版，请务必使用与已安装版本对应的汉化包。*
+📢 *压缩包按 Proxifier 版本分类。4.15 汉化包为测试版，请务必使用与已安装版本对应的汉化包。*
 
 ---
 
@@ -68,11 +68,22 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
 
 ### Proxifier v4.12 汉化安装包
 
-1. 下载 `Proxifier v4.12 Chs.7z` 压缩包。
+1. 下载 [Proxifier v4.12 Chs.7z](4.12/Proxifier%20v4.12%20Chs.7z)。
 2. 解压后包含：
    - `ProxifierSetup.exe`：官方 v4.12 安装包。
    - `CN` 文件夹：汉化过的程序文件。
 3. 安装官方 Proxifier 后，将 `CN` 文件夹内的文件覆盖到程序安装目录即可完成汉化。
+
+### Proxifier v4.12 便携版
+
+下载并解压 [Proxifier PE v4.12 Chs.7z](4.12/Proxifier%20PE%20v4.12%20Chs.7z)，然后直接运行便携版程序。此压缩包内的程序为 Proxifier PE v4.12。
+
+### Proxifier v4.14 汉化包
+
+- 标准版：[Proxifier v4.14 Chs.rar](4.14/Proxifier%20v4.14%20Chs.rar)
+- 便携版：[Proxifier PE v4.14 Chs.rar](4.14/Proxifier%20PE%20v4.14%20Chs.rar)
+
+请仅将这些压缩包用于对应的 v4.14 版本。
 
 ### Proxifier v4.15 汉化测试版
 
@@ -82,21 +93,16 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
 
 此版本仅供测试。汉化后的可执行文件修改了资源，因此不再保留原版数字签名；原始安装包和便携包仍保留在同一目录。
 
-### Proxifier PE 便携版本
-
-1. 下载 `Proxifier PE.7z` 压缩包。
-2. 解压后直接运行，无需安装，已替换好汉化文件。
-
 ---
 
 ## 🖼️ 汉化截图
 
 ### Proxifier 汉化版
-![Proxifier 汉化版](Proxifier%202025-03-29%20191255.png)
+![Proxifier 汉化版](assets/Proxifier%202025-03-29%20191255.png)
 *Proxifier 汉化版界面示例*
 
 ### Proxifier PE 汉化版
-![Proxifier PE 汉化版](Proxifier%20PE%202025-03-29%20191144.png)
+![Proxifier PE 汉化版](assets/Proxifier%20PE%202025-03-29%20191144.png)
 *Proxifier PE 汉化版界面示例*
 
 ---

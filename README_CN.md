@@ -55,7 +55,12 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
 - 📊 改进了错误报告
 - 🎨 较小的网络和 UI 改进
 
-📢 *注意：本汉化版仅针对 4.12 版本，不适用于其他版本。*
+### 📅 版本 4.15 Beta（2026.12.01）
+- 🔧 修复 UDP 套接字处理程序泄漏问题
+- 🔒 安全更新
+- 🎨 少量界面改进
+
+📢 *4.12 压缩包仅适用于 4.12。4.15 汉化包为测试版，请务必使用与已安装版本对应的汉化包。*
 
 ---
 
@@ -68,6 +73,14 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
    - `ProxifierSetup.exe`：官方 v4.12 安装包。
    - `CN` 文件夹：汉化过的程序文件。
 3. 安装官方 Proxifier 后，将 `CN` 文件夹内的文件覆盖到程序安装目录即可完成汉化。
+
+### Proxifier v4.15 汉化测试版
+
+1. 从 [4.15-Beta 文件夹](4.15-Beta/) 下载并安装原版 `ProxifierSetup.exe`。
+2. 下载 [Proxifier-v4.15-Chs-Beta.zip](4.15-Beta/Proxifier-v4.15-Chs-Beta.zip)，将压缩包内 `CN` 文件夹中的文件替换到程序安装目录。
+3. 便携版测试包：[ProxifierPE-v4.15-Chs-Beta.zip](4.15-Beta/ProxifierPE-v4.15-Chs-Beta.zip)。
+
+此版本仅供测试。汉化后的可执行文件修改了资源，因此不再保留原版数字签名；原始安装包和便携包仍保留在同一目录。
 
 ### Proxifier PE 便携版本
 
@@ -111,7 +124,7 @@ Proxifier-CN 是一款针对 [Proxifier](https://www.proxifier.com/) 软件的�
 请参考上面的 [安装与使用](#安装与使用) 部分，按照步骤下载和安装汉化包。
 
 ### 3. 汉化包适用于哪些版本的 [Proxifier](https://www.proxifier.com/)？
-本汉化包仅适用于 Proxifier 版本 4.12。
+汉化包按版本区分。仓库提供 Proxifier 4.12、4.14 汉化包，以及供测试的 4.15 Beta 版。请勿将汉化包用于其他版本。
 
 ### 4. 安装汉化包后遇到问题怎么办？
 请通过 GitHub Issues 或发送邮件至 [1564307973@qq.com](mailto:1564307973@qq.com) 反馈您的问题，我们会尽快回复。

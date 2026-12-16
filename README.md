@@ -55,7 +55,12 @@ Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.
 - 📊 Improved error reporting.
 - 🎨 Minor network and UI improvements.
 
-📢 *Note: This localization is only for version 4.12 and is not applicable to other versions.*
+### 📅 Version 4.15 Beta (2026.12.01)
+- 🔧 Fixed UDP socket handler leaks.
+- 🔒 Security updates.
+- 🎨 Minor UI improvements.
+
+📢 *The 4.12 archive is for version 4.12 only. The 4.15 package is a beta build for testing; always use a localization package that matches the installed version.*
 
 ---
 
@@ -68,6 +73,14 @@ Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.
    - `ProxifierSetup.exe`: Official v4.12 installer.
    - `CN` folder: Localized program files.
 3. Install the official Proxifier, then replace the files in the installation directory with those in the `CN` folder to complete the localization.
+
+### Proxifier v4.15 Chinese Beta
+
+1. Download and install the original `ProxifierSetup.exe` from the [4.15-Beta folder](4.15-Beta/).
+2. Download [Proxifier-v4.15-Chs-Beta.zip](4.15-Beta/Proxifier-v4.15-Chs-Beta.zip) and replace the installed program files with those in its `CN` folder.
+3. For the portable edition, use [ProxifierPE-v4.15-Chs-Beta.zip](4.15-Beta/ProxifierPE-v4.15-Chs-Beta.zip).
+
+This is a test build. The localized executables have modified resources and no longer retain the original digital signature. The original installer and portable package are kept alongside the localized files.
 
 ### Proxifier PE Portable Edition
 
@@ -111,7 +124,7 @@ Feel free to provide feedback on usage issues or suggestions through the followi
 Refer to the [Installation and Usage](#installation-and-usage) section above and follow the steps to download and install the Chinese package.
 
 ### 3. Which versions are supported by the Chinese package?
-This Chinese package is only applicable to Proxifier version 4.12.
+Packages are version-specific. The repository includes packages for Proxifier 4.12 and 4.14, plus a 4.15 beta build for testing. Do not apply a package to a different version.
 
 ### 4. Problems after installing the Chinese package?
 Please provide feedback through GitHub Issues or send an email to [1564307973@qq.com](mailto:1564307973@qq.com), and we will respond as soon as possible.
